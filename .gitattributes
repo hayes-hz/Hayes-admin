@@ -1,0 +1,9 @@
+# Windows 脚本保持 CRLF，避免 cmd 解析异常
+*.bat text eol=crlf
+*.cmd text eol=crlf
+# 其余文本统一 LF
+*.java text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
