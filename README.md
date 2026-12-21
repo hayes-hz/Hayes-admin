@@ -5,7 +5,7 @@
 ![MyBatis-Plus](https://img.shields.io/badge/MyBatis--Plus-3.5.19-blue?style=flat-square)
 ![Sa-Token](https://img.shields.io/badge/Sa--Token-1.46.0-coral?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ![Tables](https://img.shields.io/badge/tables-10-informational?style=flat-square)
 ![APIs](https://img.shields.io/badge/APIs-38-informational?style=flat-square)
 
@@ -223,4 +223,4 @@ curl -I --noproxy "*" http://127.0.0.1:8081/api/swagger-ui/index.html
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
